@@ -107,11 +107,6 @@ The webpage worked locally, but the public IP connection timed out. This step wa
 
 ![Terminal commands](images/09-challenge-terminal.png)
 
-Paste the commands you ran to install the web server and create `index.html`:
-
-```bash
-
-```
 
 ### Browser test
 
