@@ -28,4 +28,4 @@
 Security groups support allow rules only, so a public HTTP allow rule cannot exclude one source address. A network ACL evaluates rules in ascending order, so an earlier TCP 80 deny for that source IPv4 /32 takes precedence over the public allow rule.
 
 ## Clean-Up Confirmation
-- [ ] `fw-web`, `fw-app`, `fw-web-sg`, `fw-app-sg`, `fw-igw`, and `fw-vpc` (with both NACLs) deleted.
+- [x] `fw-web`, `fw-app`, `fw-web-sg`, `fw-app-sg`, `fw-igw`, and `fw-vpc` (with both NACLs) deleted.
