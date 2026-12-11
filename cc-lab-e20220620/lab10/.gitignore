@@ -1,0 +1,10 @@
+# Local Terraform inputs, saved plans, and generated exercise output
+*.tfvars
+*.tfvars.json
+*.tfplan
+*.tfplan.*
+terraform/example.txt
+terraform/.lab10-logs/
+
+# Local credential variants
+.env.*
